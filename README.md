@@ -61,4 +61,4 @@ Once the application is running, you will be greeted by the MerkleRex command-li
 
 ##  Acknowledgments
 
-*   This project was guided by the curriculum of the [Object-Oriented Programming Specialization](https://www.coursera.org/specializations/object-oriented-programming) by University College London (UCL) on Coursera.
+*   This project was guided by the curriculum of the [Object-Oriented Programming Specialization](https://www.coursera.org/specializations/object-oriented-programming-s12n) by University College London (UCL) on Coursera.
